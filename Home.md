@@ -1,1 +1,1 @@
-Welcome to the rmd2anki wiki!
+Welcome to the Tidyverse-Cookbook wiki!
